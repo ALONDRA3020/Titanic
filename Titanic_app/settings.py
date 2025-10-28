@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-yso051c9$+#t)5_6!tdhn@@995(444o2c1f$*0hjnql9$a-iha
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['titanic-wrs0.onrender.com']
 
 
 # Application definition
